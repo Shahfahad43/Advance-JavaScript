@@ -1,2 +1,2 @@
-# Advance-JavaScript
-Practicing and polishing advanced concepts of JavaScript.
+# React - Projects
+Practicing React.
